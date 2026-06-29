@@ -1,0 +1,10 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# dependencies (در صورت افزودن build در آینده)
+node_modules/
+dist/
